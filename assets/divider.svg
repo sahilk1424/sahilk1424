@@ -1,23 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="1200" height="18" role="img" aria-label="Neon Divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 14" width="1200" height="14" role="img" aria-label="Precision Hairline Divider">
   <defs>
-    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#00f5ff"/>
-      <stop offset="50%" stop-color="#a855f7"/>
-      <stop offset="82%" stop-color="#ff007f"/>
-      <stop offset="100%" stop-color="#ff007f" stop-opacity="0"/>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#3f3f46"/>
+      <stop offset="50%" stop-color="#71717a"/>
+      <stop offset="85%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#27272a" stop-opacity="0"/>
     </linearGradient>
-    <filter id="divGlow" x="-10%" y="-100%" width="120%" height="300%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
-  <line x1="40" y1="9" x2="1160" y2="9" stroke="url(#divGrad)" stroke-width="2" filter="url(#divGlow)"/>
-  <circle cx="600" cy="9" r="3.5" fill="#00f5ff" filter="url(#divGlow)">
-    <animate attributeName="cx" values="180;1020;180" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="fill" values="#00f5ff;#ff007f;#00f5ff" dur="5s" repeatCount="indefinite"/>
-  </circle>
+  <line x1="20" y1="7" x2="1180" y2="7" stroke="url(#hairGrad)" stroke-width="1"/>
+  <rect x="580" y="5.5" width="40" height="3" rx="1.5" fill="#f59e0b" opacity="0.9">
+    <animate attributeName="x" values="160;1000;160" dur="7s" repeatCount="indefinite"/>
+  </rect>
 </svg>

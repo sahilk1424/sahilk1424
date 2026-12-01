@@ -1,214 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Sahil Gunjal - Cyberpunk Neon HUD Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Sahil Gunjal - Bose Hardware Minimal x FinTech Terminal Banner">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#040511"/>
-      <stop offset="50%" stop-color="#0a0722"/>
-      <stop offset="100%" stop-color="#14062e"/>
+    <!-- Matte Anodized Obsidian Chassis -->
+    <linearGradient id="chassisBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#0f1014"/>
+      <stop offset="100%" stop-color="#09090b"/>
     </linearGradient>
 
-    <radialGradient id="horizonGlow" cx="50%" cy="72%" r="55%">
-      <stop offset="0%" stop-color="#ff007f" stop-opacity="0.42"/>
-      <stop offset="45%" stop-color="#7000ff" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#040511" stop-opacity="0"/>
+    <!-- Subtle Overhead Brushed Aluminum Sheen -->
+    <radialGradient id="topSheen" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="cyanAura" cx="50%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#00f5ff" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5ff"/>
-      <stop offset="50%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#ff007f"/>
+    <!-- Acoustic Wave Gradient -->
+    <linearGradient id="waveAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#f59e0b" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#10b981" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#00f5ff"/>
-      <stop offset="50%" stop-color="#a855f7"/>
-      <stop offset="82%" stop-color="#ff007f"/>
-      <stop offset="100%" stop-color="#ff007f" stop-opacity="0"/>
+    <linearGradient id="waveSilver" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#a1a1aa" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#a1a1aa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="eqGrad" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#7000ff"/>
-      <stop offset="50%" stop-color="#00f5ff"/>
-      <stop offset="100%" stop-color="#ff007f"/>
-    </linearGradient>
+    <!-- Subtle Dot Grid (Nothing OS / Hardware) -->
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
 
-    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
+    <filter id="ledGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <filter id="strongGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="9" result="blur1"/>
-      <feGaussianBlur stdDeviation="2.5" result="blur2"/>
-      <feMerge>
-        <feMergeNode in="blur1"/>
-        <feMergeNode in="blur2"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="4" y2="0" stroke="#00f5ff" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
-
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="336" rx="18" ry="18"/>
+    <clipPath id="chassisClip">
+      <rect x="2" y="2" width="1196" height="336" rx="16" ry="16"/>
     </clipPath>
   </defs>
 
   <style>
-    .hud-text {
-      font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace;
-      font-size: 12px;
-      letter-spacing: 2px;
-      fill: #00f5ff;
-      opacity: 0.85;
-    }
-    .hud-pink { fill: #ff2a85; }
-    .hud-green { fill: #00ff9d; }
-    .title-main {
-      font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
-      font-weight: 900;
-      font-size: 74px;
-      letter-spacing: 12px;
-    }
-    .subtitle {
-      font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: 3.5px;
-      fill: #e2e8f0;
-    }
-    .glitch-cyan { animation: glitchC 4s infinite; }
-    .glitch-pink { animation: glitchP 4s infinite; }
-    .pulse-dot { animation: blink 1.6s ease-in-out infinite; }
-    .grid-pulse { animation: gridFade 5s ease-in-out infinite; }
-    .scan-beam { animation: scanMove 5.5s linear infinite; }
-    @keyframes glitchC {
-      0%, 86%, 100% { transform: translate(0px, 0px); opacity: 0.45; }
-      88% { transform: translate(-5px, 1px); opacity: 0.9; }
-      90% { transform: translate(3px, -2px); opacity: 0.35; }
-      92% { transform: translate(-3px, 1px); opacity: 0.8; }
-      95% { transform: translate(0px, 0px); opacity: 0.45; }
-    }
-    @keyframes glitchP {
-      0%, 86%, 100% { transform: translate(0px, 0px); opacity: 0.45; }
-      88% { transform: translate(5px, -1px); opacity: 0.9; }
-      90% { transform: translate(-3px, 2px); opacity: 0.35; }
-      92% { transform: translate(3px, -1px); opacity: 0.8; }
-      95% { transform: translate(0px, 0px); opacity: 0.45; }
-    }
-    @keyframes blink {
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .meta { font-size: 11px; letter-spacing: 2px; fill: #a1a1aa; font-weight: 600; }
+    .amber { fill: #f59e0b; }
+    .green { fill: #10b981; }
+    .title { font-size: 68px; font-weight: 800; letter-spacing: 12px; fill: #fafafa; }
+    .sub { font-size: 13.5px; letter-spacing: 3.5px; fill: #d4d4d8; font-weight: 500; }
+    .ticker { font-size: 11.5px; letter-spacing: 1.4px; font-weight: 600; }
+    .led { animation: ledPulse 2.2s ease-in-out infinite; }
+    @keyframes ledPulse {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.2; }
-    }
-    @keyframes gridFade {
-      0%, 100% { opacity: 0.38; }
-      50% { opacity: 0.68; }
-    }
-    @keyframes scanMove {
-      0% { transform: translateY(-30px); opacity: 0; }
-      10% { opacity: 0.38; }
-      90% { opacity: 0.38; }
-      100% { transform: translateY(360px); opacity: 0; }
+      50% { opacity: 0.3; }
     }
   </style>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Base Background -->
-    <rect x="0" y="0" width="1200" height="340" fill="url(#bgGrad)"/>
-    <rect x="0" y="0" width="1200" height="340" fill="url(#horizonGlow)"/>
-    <rect x="0" y="0" width="1200" height="340" fill="url(#cyanAura)"/>
+  <g clip-path="url(#chassisClip)">
+    <!-- Base Chassis -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#chassisBg)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#topSheen)"/>
 
-    <!-- Synthwave Perspective Grid -->
-    <g class="grid-pulse" stroke="#ff007f" stroke-width="1" opacity="0.45">
-      <line x1="0" y1="230" x2="1200" y2="230" stroke="#00f5ff" stroke-width="1.5" opacity="0.75"/>
-      <line x1="0" y1="240" x2="1200" y2="240" opacity="0.5"/>
-      <line x1="0" y1="254" x2="1200" y2="254" opacity="0.58"/>
-      <line x1="0" y1="272" x2="1200" y2="272" opacity="0.68"/>
-      <line x1="0" y1="294" x2="1200" y2="294" opacity="0.78"/>
-      <line x1="0" y1="320" x2="1200" y2="320" opacity="0.9"/>
-      <line x1="600" y1="230" x2="600" y2="340"/>
-      <line x1="540" y1="230" x2="430" y2="340"/>
-      <line x1="480" y1="230" x2="260" y2="340"/>
-      <line x1="420" y1="230" x2="90" y2="340"/>
-      <line x1="360" y1="230" x2="-80" y2="340"/>
-      <line x1="660" y1="230" x2="770" y2="340"/>
-      <line x1="720" y1="230" x2="940" y2="340"/>
-      <line x1="780" y1="230" x2="1110" y2="340"/>
-      <line x1="840" y1="230" x2="1280" y2="340"/>
+    <!-- Top Hardware Status Bar -->
+    <rect x="0" y="0" width="1200" height="44" fill="#0d0e12"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#27272a" stroke-width="1"/>
+    <circle class="led" cx="30" cy="22" r="4" fill="#10b981" filter="url(#ledGlow)"/>
+    <text x="44" y="26" class="mono meta"><tspan class="green">ONLINE</tspan>  //  SAHIL-GUNJAL.TERMINAL  [REV 4.0]</text>
+    <text x="600" y="26" text-anchor="middle" class="mono meta">ACOUSTIC.OPS  ×  FINTECH.AI</text>
+    <text x="1172" y="26" text-anchor="end" class="mono meta">PUNE, IN  <tspan class="amber">IST +05:30</tspan></text>
+
+    <!-- Machined Corner Registration Marks -->
+    <g stroke="#3f3f46" stroke-width="1.2" fill="none">
+      <path d="M22,64 L22,56 L30,56"/>
+      <path d="M1170,56 L1178,56 L1178,64"/>
+      <path d="M22,272 L22,280 L30,280"/>
+      <path d="M1170,280 L1178,280 L1178,272"/>
     </g>
 
-    <!-- Left Neon Audio Spectrum Equalizer (BOSE-Inspired) -->
-    <g fill="url(#eqGrad)" filter="url(#neonGlow)" opacity="0.88">
-      <rect x="44" y="150" width="8" height="40" rx="3"><animate attributeName="height" values="18;56;24;48;18" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="172;134;166;142;172" dur="1.4s" repeatCount="indefinite"/></rect>
-      <rect x="58" y="132" width="8" height="58" rx="3"><animate attributeName="height" values="42;16;64;28;42" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="148;174;126;162;148" dur="1.1s" repeatCount="indefinite"/></rect>
-      <rect x="72" y="118" width="8" height="72" rx="3"><animate attributeName="height" values="62;26;76;34;62" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="128;164;114;156;128" dur="1.6s" repeatCount="indefinite"/></rect>
-      <rect x="86" y="140" width="8" height="50" rx="3"><animate attributeName="height" values="28;68;20;54;28" dur="1.25s" repeatCount="indefinite"/><animate attributeName="y" values="162;122;170;136;162" dur="1.25s" repeatCount="indefinite"/></rect>
-      <rect x="100" y="128" width="8" height="62" rx="3"><animate attributeName="height" values="50;22;70;38;50" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="140;168;120;152;140" dur="1.5s" repeatCount="indefinite"/></rect>
-      <rect x="114" y="148" width="8" height="42" rx="3"><animate attributeName="height" values="22;52;30;62;22" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="168;138;160;128;168" dur="1.3s" repeatCount="indefinite"/></rect>
-      <rect x="128" y="158" width="8" height="32" rx="3"><animate attributeName="height" values="36;14;48;20;36" dur="1.05s" repeatCount="indefinite"/><animate attributeName="y" values="154;176;142;170;154" dur="1.05s" repeatCount="indefinite"/></rect>
+    <!-- Subtle Animated Acoustic Waveform (Bose Hardware Signature) -->
+    <path d="M40,206 Q160,174 280,206 T520,206 T760,206 T1000,206 T1160,206" fill="none" stroke="url(#waveSilver)" stroke-width="1.4">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M40,206 Q160,174 280,206 T520,206 T760,206 T1000,206 T1160,206;
+                M40,206 Q160,238 280,206 T520,206 T760,206 T1000,206 T1160,206;
+                M40,206 Q160,174 280,206 T520,206 T760,206 T1000,206 T1160,206"/>
+    </path>
+    <path d="M40,206 Q190,234 340,206 T640,206 T940,206 T1160,206" fill="none" stroke="url(#waveAmber)" stroke-width="1.8" filter="url(#ledGlow)">
+      <animate attributeName="d" dur="4.8s" repeatCount="indefinite"
+        values="M40,206 Q190,234 340,206 T640,206 T940,206 T1160,206;
+                M40,206 Q190,178 340,206 T640,206 T940,206 T1160,206;
+                M40,206 Q190,234 340,206 T640,206 T940,206 T1160,206"/>
+    </path>
+
+    <!-- Minimal Left/Right Precision Acoustic VU Bars -->
+    <g fill="#f59e0b" opacity="0.72">
+      <rect x="44" y="142" width="3" height="24" rx="1.5"><animate attributeName="height" values="12;38;18;32;12" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="154;128;148;134;154" dur="1.8s" repeatCount="indefinite"/></rect>
+      <rect x="53" y="130" width="3" height="36" rx="1.5"><animate attributeName="height" values="32;14;46;20;32" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="134;152;120;146;134" dur="1.4s" repeatCount="indefinite"/></rect>
+      <rect x="62" y="122" width="3" height="44" rx="1.5"><animate attributeName="height" values="42;18;52;26;42" dur="2.0s" repeatCount="indefinite"/><animate attributeName="y" values="124;148;114;140;124" dur="2.0s" repeatCount="indefinite"/></rect>
+      <rect x="71" y="138" width="3" height="28" rx="1.5"><animate attributeName="height" values="20;42;14;34;20" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="146;124;152;132;146" dur="1.6s" repeatCount="indefinite"/></rect>
+    </g>
+    <g fill="#10b981" opacity="0.72">
+      <rect x="1126" y="138" width="3" height="28" rx="1.5"><animate attributeName="height" values="20;42;14;34;20" dur="1.65s" repeatCount="indefinite"/><animate attributeName="y" values="146;124;152;132;146" dur="1.65s" repeatCount="indefinite"/></rect>
+      <rect x="1135" y="122" width="3" height="44" rx="1.5"><animate attributeName="height" values="42;18;52;26;42" dur="1.95s" repeatCount="indefinite"/><animate attributeName="y" values="124;148;114;140;124" dur="1.95s" repeatCount="indefinite"/></rect>
+      <rect x="1144" y="130" width="3" height="36" rx="1.5"><animate attributeName="height" values="32;14;46;20;32" dur="1.45s" repeatCount="indefinite"/><animate attributeName="y" values="134;152;120;146;134" dur="1.45s" repeatCount="indefinite"/></rect>
+      <rect x="1153" y="142" width="3" height="24" rx="1.5"><animate attributeName="height" values="12;38;18;32;12" dur="1.75s" repeatCount="indefinite"/><animate attributeName="y" values="154;128;148;134;154" dur="1.75s" repeatCount="indefinite"/></rect>
     </g>
 
-    <!-- Right Neon Audio Spectrum Equalizer (Mirrored) -->
-    <g fill="url(#eqGrad)" filter="url(#neonGlow)" opacity="0.88">
-      <rect x="1064" y="158" width="8" height="32" rx="3"><animate attributeName="height" values="36;14;48;20;36" dur="1.15s" repeatCount="indefinite"/><animate attributeName="y" values="154;176;142;170;154" dur="1.15s" repeatCount="indefinite"/></rect>
-      <rect x="1078" y="148" width="8" height="42" rx="3"><animate attributeName="height" values="22;52;30;62;22" dur="1.35s" repeatCount="indefinite"/><animate attributeName="y" values="168;138;160;128;168" dur="1.35s" repeatCount="indefinite"/></rect>
-      <rect x="1092" y="128" width="8" height="62" rx="3"><animate attributeName="height" values="50;22;70;38;50" dur="1.55s" repeatCount="indefinite"/><animate attributeName="y" values="140;168;120;152;140" dur="1.55s" repeatCount="indefinite"/></rect>
-      <rect x="1106" y="140" width="8" height="50" rx="3"><animate attributeName="height" values="28;68;20;54;28" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="162;122;170;136;162" dur="1.2s" repeatCount="indefinite"/></rect>
-      <rect x="1120" y="118" width="8" height="72" rx="3"><animate attributeName="height" values="62;26;76;34;62" dur="1.65s" repeatCount="indefinite"/><animate attributeName="y" values="128;164;114;156;128" dur="1.65s" repeatCount="indefinite"/></rect>
-      <rect x="1134" y="132" width="8" height="58" rx="3"><animate attributeName="height" values="42;16;64;28;42" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="148;174;126;162;148" dur="1.1s" repeatCount="indefinite"/></rect>
-      <rect x="1148" y="150" width="8" height="40" rx="3"><animate attributeName="height" values="18;56;24;48;18" dur="1.45s" repeatCount="indefinite"/><animate attributeName="y" values="172;134;166;142;172" dur="1.45s" repeatCount="indefinite"/></rect>
-    </g>
+    <!-- Core Typography -->
+    <text x="600" y="150" text-anchor="middle" class="sans title">SAHIL GUNJAL</text>
+    <text x="600" y="250" text-anchor="middle" class="mono sub">RETAIL OPERATIONS @ <tspan class="amber" font-weight="700">BOSE</tspan>  ·  BBA FINANCE  ·  AI &amp; DIGITAL BUILDER</text>
 
-    <!-- Animated Scanning Laser Beam -->
-    <rect class="scan-beam" x="0" y="0" width="1200" height="3" fill="#00f5ff" opacity="0.28" filter="url(#neonGlow)"/>
-
-    <!-- CRT Scanlines -->
-    <rect x="0" y="0" width="1200" height="340" fill="url(#scanlines)"/>
-
-    <!-- Corner HUD Brackets -->
-    <g stroke="#00f5ff" stroke-width="2.5" fill="none" filter="url(#neonGlow)">
-      <polyline points="24,54 24,24 58,24"/>
-      <polyline points="1142,24 1176,24 1176,54"/>
-      <polyline points="24,286 24,316 58,316" stroke="#ff007f"/>
-      <polyline points="1142,316 1176,316 1176,286" stroke="#ff007f"/>
-    </g>
-
-    <!-- Top HUD Telemetry -->
-    <circle class="pulse-dot" cx="46" cy="42" r="4.5" fill="#00ff9d" filter="url(#neonGlow)"/>
-    <text x="62" y="46" class="hud-text">SYS.ONLINE // NODE: SAHILK1424</text>
-    <text x="600" y="46" text-anchor="middle" class="hud-text hud-green" opacity="0.75">[ AUDIO.EQ :: ACTIVE ]</text>
-    <text x="1156" y="46" text-anchor="end" class="hud-text hud-pink">LOC: PUNE.IN // @BOSE</text>
-
-    <!-- Main Glitch Neon Title -->
-    <g transform="translate(600, 154)" text-anchor="middle">
-      <text x="-3" y="0" class="title-main glitch-cyan" fill="#00f5ff">SAHIL GUNJAL</text>
-      <text x="3" y="0" class="title-main glitch-pink" fill="#ff007f">SAHIL GUNJAL</text>
-      <text x="0" y="0" class="title-main" fill="url(#titleGrad)" filter="url(#strongGlow)">SAHIL GUNJAL</text>
-    </g>
-
-    <!-- Glowing Neon Accent Bar -->
-    <rect x="210" y="180" width="780" height="3.5" rx="2" fill="url(#barGrad)" filter="url(#neonGlow)"/>
-
-    <!-- Subtitle Pill -->
-    <g transform="translate(600, 220)" text-anchor="middle">
-      <rect x="-390" y="-22" width="780" height="36" rx="18" fill="#090b1f" fill-opacity="0.86" stroke="#00f5ff" stroke-opacity="0.6" stroke-width="1.2"/>
-      <text x="0" y="2" class="subtitle">AI &amp; DIGITAL BUILDER  <tspan fill="#ff007f">⚡</tspan>  RETAIL OPS @ BOSE  <tspan fill="#00f5ff">⚡</tspan>  BBA FINANCE</text>
-    </g>
-
-    <!-- Bottom HUD Metadata -->
-    <text x="46" y="304" class="hud-text" opacity="0.7">&gt;_ BRIDGING BUSINESS OPERATIONS, FINANCE &amp; AI TOOLS</text>
-    <text x="1156" y="304" text-anchor="end" class="hud-text" opacity="0.7">GERMAN B1 // CYBER-HUD v3.0</text>
+    <!-- Bottom FinTech Bloomberg Ticker Bar -->
+    <rect x="0" y="294" width="1200" height="46" fill="#0d0e12"/>
+    <line x1="0" y1="294" x2="1200" y2="294" stroke="#27272a" stroke-width="1"/>
+    <text x="28" y="321" class="mono ticker" fill="#e4e4e7">
+      <tspan fill="#f59e0b">$BOSE.OPS</tspan> <tspan fill="#10b981">▲ ACTIVE</tspan>
+      <tspan fill="#3f3f46">   |   </tspan>
+      <tspan fill="#f59e0b">$FINANCE</tspan> <tspan fill="#d4d4d8">BBA.TRACK</tspan>
+      <tspan fill="#3f3f46">   |   </tspan>
+      <tspan fill="#f59e0b">$STACK</tspan> <tspan fill="#d4d4d8">NEXTJS · TS · GEMINI · FIREBASE</tspan>
+      <tspan fill="#3f3f46">   |   </tspan>
+      <tspan fill="#f59e0b">$DE.LANG</tspan> <tspan fill="#10b981">▲ B1</tspan>
+      <tspan fill="#3f3f46">   |   </tspan>
+      <tspan fill="#f59e0b">$KPI.BI</tspan> <tspan fill="#10b981">▲ LIVE</tspan>
+    </text>
   </g>
 
-  <rect x="2" y="2" width="1196" height="336" rx="18" ry="18" fill="none" stroke="url(#barGrad)" stroke-width="2"/>
+  <!-- Brushed Titanium Hairline Frame -->
+  <rect x="2" y="2" width="1196" height="336" rx="16" ry="16" fill="none" stroke="#27272a" stroke-width="1.5"/>
 </svg>

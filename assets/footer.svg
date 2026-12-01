@@ -1,52 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Cyberpunk Neon Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Bose Hardware Minimal x FinTech Footer">
   <defs>
-    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050614"/>
-      <stop offset="50%" stop-color="#0d0826"/>
-      <stop offset="100%" stop-color="#14072e"/>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#111216"/>
     </linearGradient>
-    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#ff007f" stop-opacity="0.35"/>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#10b981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff007f" stop-opacity="0.28"/>
-      <stop offset="50%" stop-color="#00f5ff" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#7000ff" stop-opacity="0.28"/>
-    </linearGradient>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5ff"/>
-      <stop offset="50%" stop-color="#a855f7"/>
-      <stop offset="100%" stop-color="#ff007f"/>
-    </linearGradient>
-    <clipPath id="footClip">
-      <rect x="2" y="2" width="1196" height="106" rx="14" ry="14"/>
+    <clipPath id="fClip">
+      <rect x="2" y="2" width="1196" height="92" rx="12" ry="12"/>
     </clipPath>
-    <filter id="footGlow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
-
-  <g clip-path="url(#footClip)">
-    <rect x="0" y="0" width="1200" height="110" fill="url(#footBg)"/>
-    <path d="M0,70 C240,30 420,105 660,65 C900,25 1040,95 1200,55 L1200,110 L0,110 Z" fill="url(#waveGrad1)">
-      <animate attributeName="d" dur="8s" repeatCount="indefinite"
-        values="M0,70 C240,30 420,105 660,65 C900,25 1040,95 1200,55 L1200,110 L0,110 Z;
-                M0,60 C260,100 440,30 680,75 C920,105 1060,35 1200,70 L1200,110 L0,110 Z;
-                M0,70 C240,30 420,105 660,65 C900,25 1040,95 1200,55 L1200,110 L0,110 Z"/>
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="1200" height="96" fill="url(#fBg)"/>
+    <path d="M40,68 Q220,44 400,68 T760,68 T1160,68" fill="none" stroke="url(#fWave)" stroke-width="1.5">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M40,68 Q220,44 400,68 T760,68 T1160,68;
+                M40,68 Q220,90 400,68 T760,68 T1160,68;
+                M40,68 Q220,44 400,68 T760,68 T1160,68"/>
     </path>
-    <path d="M0,85 C300,50 500,110 780,72 C980,45 1100,90 1200,75 L1200,110 L0,110 Z" fill="url(#waveGrad2)"/>
-    <text x="600" y="54" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#00f5ff" filter="url(#footGlow)">
-      // END OF TRANSMISSION — LET'S BUILD SOMETHING ELECTRIC ⚡
+    <text x="600" y="42" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="12.5" font-weight="700" letter-spacing="3" fill="#fafafa">
+      SAHIL GUNJAL  <tspan fill="#f59e0b">//</tspan>  PRECISION OPS × AI ENGINEERING
     </text>
-    <text x="600" y="78" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="11" letter-spacing="2" fill="#cbd5e1" opacity="0.8">
-      SAHILK1424  •  PUNE, INDIA  •  ALWAYS SHIPPING
+    <text x="600" y="64" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="10.5" letter-spacing="2" fill="#71717a">
+      BOSE AMPLE RETAIL  ·  BBA FINANCE  ·  PUNE, INDIA  ·  END OF FEED
     </text>
   </g>
-  <rect x="2" y="2" width="1196" height="106" rx="14" ry="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" opacity="0.7"/>
+  <rect x="2" y="2" width="1196" height="92" rx="12" ry="12" fill="none" stroke="#27272a" stroke-width="1.5"/>
 </svg>
