@@ -80,8 +80,8 @@
     .title-main {
       font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
       font-weight: 900;
-      font-size: 86px;
-      letter-spacing: 18px;
+      font-size: 72px;
+      letter-spacing: 12px;
     }
     .subtitle {
       font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
@@ -198,24 +198,24 @@
     <!-- Main Glitch Neon Title -->
     <g transform="translate(600, 152)" text-anchor="middle">
       <!-- Cyan Chromatic Aberration Layer -->
-      <text x="-3" y="0" class="title-main glitch-cyan" fill="#00f5ff">SAHIL</text>
+      <text x="-3" y="0" class="title-main glitch-cyan" fill="#00f5ff">SAHIL GUNJAL</text>
       <!-- Magenta Chromatic Aberration Layer -->
-      <text x="3" y="0" class="title-main glitch-pink" fill="#ff007f">SAHIL</text>
+      <text x="3" y="0" class="title-main glitch-pink" fill="#ff007f">SAHIL GUNJAL</text>
       <!-- Core Glowing Title -->
-      <text x="0" y="0" class="title-main" fill="url(#titleGrad)" filter="url(#strongGlow)">SAHIL</text>
+      <text x="0" y="0" class="title-main" fill="url(#titleGrad)" filter="url(#strongGlow)">SAHIL GUNJAL</text>
     </g>
 
     <!-- Glowing Neon Accent Bar -->
-    <rect x="260" y="176" width="680" height="3.5" rx="2" fill="url(#barGrad)" filter="url(#neonGlow)"/>
+    <rect x="220" y="176" width="760" height="3.5" rx="2" fill="url(#barGrad)" filter="url(#neonGlow)"/>
 
     <!-- Subtitle Pill -->
     <g transform="translate(600, 214)" text-anchor="middle">
-      <rect x="-320" y="-22" width="640" height="36" rx="18" fill="#090b1f" fill-opacity="0.82" stroke="#00f5ff" stroke-opacity="0.55" stroke-width="1.2"/>
-      <text x="0" y="2" class="subtitle">FULL-STACK DEVELOPER  <tspan fill="#ff007f">⚡</tspan>  AI BUILDER  <tspan fill="#00f5ff">⚡</tspan>  NEXT.JS &amp; GEMINI</text>
+      <rect x="-380" y="-22" width="760" height="36" rx="18" fill="#090b1f" fill-opacity="0.82" stroke="#00f5ff" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="0" y="2" class="subtitle">AI &amp; DIGITAL BUILDER  <tspan fill="#ff007f">⚡</tspan>  RETAIL OPS @ BOSE  <tspan fill="#00f5ff">⚡</tspan>  BBA FINANCE</text>
     </g>
 
     <!-- Bottom HUD Metadata -->
-    <text x="46" y="286" class="hud-text" opacity="0.65">&gt;_ CRAFTING ELECTRIC WEB &amp; AI EXPERIENCES</text>
+    <text x="46" y="286" class="hud-text" opacity="0.65">&gt;_ BRIDGING BUSINESS OPERATIONS, FINANCE &amp; AI TOOLS</text>
     <text x="1156" y="286" text-anchor="end" class="hud-text" opacity="0.65">v2.0 // CYBER-NEON</text>
   </g>
 
