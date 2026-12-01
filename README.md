@@ -1,16 +1,14 @@
 <div align="center">
 
-<!-- CYBERPUNK NEON HERO BANNER -->
-<img src="./assets/banner.svg" alt="Sahil Gunjal - Cyberpunk Neon Banner" width="100%" />
+<!-- CYBERPUNK NEON HERO BANNER WITH ANIMATED AUDIO EQUALIZER -->
+<img src="./assets/banner.svg" alt="Sahil Gunjal - Cyberpunk Neon HUD Banner" width="100%" />
 
 <br/>
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://github.com/sahilk1424">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&multiline=false&width=780&height=45&lines=%E2%9A%A1+Bridging+Business+Operations%2C+Finance+%26+AI+Tools;%F0%9F%8E%A7+Demonstration+Specialist+%40+BOSE+%E2%80%A2+Pune%2C+India;%F0%9F%9A%80+Building+Next.js%2C+Firebase%2C+Supabase+%26+Gemini+AI+Apps;%F0%9F%87%A9%F0%9F%87%AA+BBA+in+Finance+%E2%80%A2+German+B1+Learner+%E2%80%A2+KPI+Dashboards" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&multiline=false&width=790&height=44&lines=%E2%9A%A1+Bridging+Business+Operations%2C+Finance+%26+AI+Tools;%F0%9F%8E%A7+Demonstration+Specialist+%40+BOSE+%E2%80%A2+Pune%2C+India;%F0%9F%9A%80+Building+Next.js%2C+Firebase%2C+Supabase+%26+Gemini+AI+Apps;%F0%9F%87%A9%F0%9F%87%AA+BBA+in+Finance+%E2%80%A2+German+B1+%E2%80%A2+AI+KPI+Dashboards" alt="Typing SVG" />
 </a>
-
-<br/>
 
 <!-- NEON CONNECT & TELEMETRY BADGES -->
 <p>
@@ -20,33 +18,40 @@
   <a href="mailto:sahilgunjal12345@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say_Hi-0b0824?style=for-the-badge&logo=gmail&logoColor=ff007f&labelColor=050614&color=ff007f" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Role-BOSE_Audio-0b0824?style=for-the-badge&logo=bose&logoColor=a855f7&labelColor=050614&color=a855f7" alt="BOSE" />
-  <img src="https://img.shields.io/badge/Location-Pune%2C_India-0b0824?style=for-the-badge&logo=googlemaps&logoColor=00ff9d&labelColor=050614&color=00ff9d" alt="Location" />
+  <img src="https://img.shields.io/badge/Org-BOSE_Audio-0b0824?style=for-the-badge&logo=bose&logoColor=a855f7&labelColor=050614&color=a855f7" alt="BOSE" />
+  <img src="https://img.shields.io/badge/Base-Pune%2C_India-0b0824?style=for-the-badge&logo=googlemaps&logoColor=00ff9d&labelColor=050614&color=00ff9d" alt="Location" />
   <img src="https://komarev.com/ghpvc/?username=sahilk1424&label=VIEWS&color=ff007f&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
+<!-- ANIMATED CYBERPUNK TERMINAL & CAPABILITY TELEMETRY HUD -->
+<img src="./assets/hud-profile.svg" alt="Sahil Gunjal - Cyberpunk System HUD" width="100%" />
+
+<br/>
+<img src="./assets/divider.svg" width="100%" alt="divider" />
+
 </div>
 
-## ⚡ `> whoami`
+## 🚀 Holographic Mission Deck
 
-```ts
-const sahilGunjal = {
-  handle: "sahilk1424",
-  location: "Pune, India 🇮🇳",
-  role: "Demonstration Specialist @ BOSE (Ample Retail Pvt. Ltd.)",
-  education: "BBA in Finance — Amity University Online",
-  superpower: "Turning retail & business workflows into AI-powered digital tools",
-  builds: [
-    "PrüfungsPilot — AI-powered German exam prep web app",
-    "Firebase Store Walk-In Tracker — real-time retail footfall logging",
-    "AI-Assisted KPI Dashboards — automated sales & store ops reporting",
-  ],
-  languages: ["English (Pro)", "German (B1 🇩🇪)", "Hindi (Fluent)", "Marathi (Native)"],
-  offDuty: ["Photography 📸", "Chess ♟️", "Basketball 🏀", "Cricket 🏏"],
-};
-```
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33.3%">
+        <a href="https://github.com/sahilk1424/pruefungspilot">
+          <img src="./assets/card-pruefungspilot.svg" alt="PrüfungsPilot" width="100%" />
+        </a>
+      </td>
+      <td align="center" width="33.3%">
+        <img src="./assets/card-walkin.svg" alt="Firebase Store Walk-In Tracker" width="100%" />
+      </td>
+      <td align="center" width="33.3%">
+        <img src="./assets/card-kpi.svg" alt="AI-Assisted KPI Dashboards" width="100%" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="divider" />
@@ -56,57 +61,60 @@ const sahilGunjal = {
 
 <div align="center">
 
-#### `// WEB, FULL-STACK & MOTION`
-![TypeScript](https://img.shields.io/badge/TypeScript-0b0824?style=for-the-badge&logo=typescript&logoColor=00f5ff)
-![JavaScript](https://img.shields.io/badge/JavaScript-0b0824?style=for-the-badge&logo=javascript&logoColor=f7df1e)
-![Next.js](https://img.shields.io/badge/Next.js-0b0824?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
-![React](https://img.shields.io/badge/React-0b0824?style=for-the-badge&logo=react&logoColor=00f5ff)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b0824?style=for-the-badge&logo=tailwindcss&logoColor=00f5ff)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,supabase,firebase,postgres,git,github,ps,vscode&theme=dark&perline=13" alt="Tech Stack Icons" />
+</a>
+
+<br/><br/>
+
+![Google Gemini AI](https://img.shields.io/badge/Google_Gemini_AI-0b0824?style=for-the-badge&logo=googlegemini&logoColor=a855f7)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0b0824?style=for-the-badge&logo=framer&logoColor=ff007f)
-
-#### `// CLOUD, DATA & AI`
-![Google Gemini](https://img.shields.io/badge/Google_Gemini_AI-0b0824?style=for-the-badge&logo=googlegemini&logoColor=a855f7)
-![Supabase](https://img.shields.io/badge/Supabase-0b0824?style=for-the-badge&logo=supabase&logoColor=00ff9d)
-![Firebase](https://img.shields.io/badge/Firebase-0b0824?style=for-the-badge&logo=firebase&logoColor=ffca28)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b0824?style=for-the-badge&logo=postgresql&logoColor=00f5ff)
-![Node.js](https://img.shields.io/badge/Node.js-0b0824?style=for-the-badge&logo=nodedotjs&logoColor=00ff9d)
 ![Zod](https://img.shields.io/badge/Zod-0b0824?style=for-the-badge&logo=zod&logoColor=00f5ff)
-
-#### `// ANALYTICS, OPS & CREATIVE`
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-0b0824?style=for-the-badge&logo=microsoftexcel&logoColor=00ff9d)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-0b0824?style=for-the-badge&logo=adobephotoshop&logoColor=00f5ff)
-![Adobe Lightroom](https://img.shields.io/badge/Lightroom-0b0824?style=for-the-badge&logo=adobelightroom&logoColor=a855f7)
-![Git](https://img.shields.io/badge/Git-0b0824?style=for-the-badge&logo=git&logoColor=ff007f)
+![Microsoft Excel](https://img.shields.io/badge/Excel_%26_KPI_BI-0b0824?style=for-the-badge&logo=microsoftexcel&logoColor=00ff9d)
+![Adobe Lightroom](https://img.shields.io/badge/Lightroom-0b0824?style=for-the-badge&logo=adobelightroom&logoColor=00f5ff)
 
 <br/>
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
 </div>
 
-## 🚀 Featured Missions & Builds
+## 🧭 Career & Education `git log --graph`
+
+<details open>
+<summary><code>$ git log --graph --decorate --oneline --all</code> — Click to toggle timeline</summary>
+
+```text
+* 2025-Present (HEAD -> main, tag: BBA-Finance)
+|  🎓 Bachelor of Business Administration (BBA) — Finance
+|     Amity University Online • Pune, India
+|
+* 2023-Present (origin/career, tag: BOSE)
+|  🎧 Demonstration Specialist @ BOSE (Ample Retail Pvt. Ltd.)
+|     Premium audio consultations, store ops, CRM, stock audits,
+|     Firebase Walk-In Tracker & AI-assisted KPI dashboards
+|
+* 2023 (tag: Hamleys)
+|  🎯 Fun Consultant @ Hamleys (Reliance Brands Limited)
+|     Interactive demos, merchandising, consultative retail CX
+|
+* Class XII (tag: Fergusson-College)
+   🔬 Higher Secondary Education (Science — 77.33%)
+      D.E.S. Fergusson College, Pune
+```
+
+</details>
 
 <div align="center">
-
-<a href="https://github.com/sahilk1424/pruefungspilot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sahilk1424&repo=pruefungspilot&bg_color=0b0824&title_color=00f5ff&text_color=e2e8f0&icon_color=ff007f&border_color=ff007f&border_radius=12" alt="pruefungspilot" />
-</a>
-
-</div>
-
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| ⚡ **[PrüfungsPilot](https://github.com/sahilk1424/pruefungspilot)** | AI-powered German exam prep platform | `Next.js 16` `TypeScript` `Supabase` `Google Gemini AI` `Tailwind` |
-| 📊 **AI-Assisted KPI Dashboards** | Automated retail sales & operations reporting | `AI Workflows` `KPI Analytics` `Excel` |
-| 🔥 **Store Walk-In Tracker** | Real-time retail footfall & engagement tracker | `Firebase` `Web App` `Retail Ops` |
-
-<div align="center">
-  <br/>
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </div>
 
-## 📊 Live GitHub Telemetry
+## 🏆 Live GitHub Telemetry & Trophies
 
 <div align="center">
+
+<p>
+  <img src="https://github-profile-trophy.vercel.app/?username=sahilk1424&theme=radical&no-frame=true&no-bg=false&margin-w=10&column=6" alt="GitHub Trophies" />
+</p>
 
 <p>
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=sahilk1424&show_icons=true&bg_color=0b0824&title_color=00f5ff&text_color=e2e8f0&icon_color=ff007f&border_color=00f5ff&border_radius=12" alt="Sahil's GitHub Stats" />
@@ -119,6 +127,10 @@ const sahilGunjal = {
 
 <p>
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=sahilk1424&bg_color=0b0824&color=00f5ff&line=ff007f&point=00f5ff&area=true&area_color=7000ff&hide_border=false&custom_title=%E2%9A%A1%20LIVE%20CONTRIBUTION%20TELEMETRY" alt="Contribution Activity Graph" />
+</p>
+
+<p>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
 </p>
 
 <br/>

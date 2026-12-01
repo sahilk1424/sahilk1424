@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 215" width="385" height="215" role="img" aria-label="PruefungsPilot Mission Card">
+  <defs>
+    <linearGradient id="c1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07081a"/>
+      <stop offset="100%" stop-color="#13092e"/>
+    </linearGradient>
+    <linearGradient id="c1Top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="g1"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="2" y="2" width="381" height="211" rx="14" fill="url(#c1Bg)" stroke="#00f5ff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="20" y="2" width="140" height="3.5" rx="2" fill="url(#c1Top)" filter="url(#g1)"/>
+  <circle cx="26" cy="28" r="4" fill="#00ff9d" filter="url(#g1)"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="38" y="32" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#00ff9d">MISSION 01 // ACTIVE REPO</text>
+  <text x="22" y="68" font-family="'Segoe UI',system-ui,sans-serif" font-size="22" font-weight="800" fill="#ffffff">PrüfungsPilot</text>
+  <text x="22" y="96" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#cbd5e1">AI-powered German exam prep web app</text>
+  <text x="22" y="116" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#cbd5e1">with adaptive practice, instant Gemini</text>
+  <text x="22" y="136" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#cbd5e1">feedback &amp; Supabase persistence.</text>
+  <!-- Tech Pills -->
+  <rect x="22" y="158" width="76" height="24" rx="6" fill="#0c1738" stroke="#00f5ff" stroke-opacity="0.6"/>
+  <text x="60" y="174" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700" fill="#00f5ff">Next.js 16</text>
+  <rect x="106" y="158" width="82" height="24" rx="6" fill="#180d38" stroke="#a855f7" stroke-opacity="0.6"/>
+  <text x="147" y="174" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700" fill="#d8b4fe">Gemini AI</text>
+  <rect x="196" y="158" width="76" height="24" rx="6" fill="#082423" stroke="#00ff9d" stroke-opacity="0.6"/>
+  <text x="234" y="174" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700" fill="#00ff9d">Supabase</text>
+  <rect x="280" y="158" width="84" height="24" rx="6" fill="#1f0a2c" stroke="#ff007f" stroke-opacity="0.6"/>
+  <text x="322" y="174" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700" fill="#ff79c6">TypeScript</text>
+  <text x="364" y="200" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="10" fill="#00f5ff" opacity="0.8">CLICK TO OPEN REPO ↗</text>
+</svg>
